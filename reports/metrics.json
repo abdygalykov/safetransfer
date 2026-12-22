@@ -1,0 +1,460 @@
+{
+  "data_file": "PS_20174392719_1491204439457_log.csv",
+  "eda": {
+    "rows": 6362620,
+    "fraud": 8213,
+    "fraud_rate": 0.001290820448180152,
+    "steps": 743,
+    "by_type": {
+      "CASH_IN": {
+        "rows": 1399284,
+        "fraud": 0
+      },
+      "CASH_OUT": {
+        "rows": 2237500,
+        "fraud": 4116
+      },
+      "DEBIT": {
+        "rows": 41432,
+        "fraud": 0
+      },
+      "PAYMENT": {
+        "rows": 2151495,
+        "fraud": 0
+      },
+      "TRANSFER": {
+        "rows": 532909,
+        "fraud": 4097
+      }
+    },
+    "scored_rows": 2770409,
+    "scored_fraud_rate": 0.002964544224336551,
+    "fraud_amount_equals_balance": 0.9782052843053696,
+    "honest_amount_equals_balance": 0.0,
+    "honest_zero_balance": 0.4737321319703598,
+    "honest_amount_exceeds_balance": 0.42721950216422006,
+    "fraud_amount_mean": 1467967.2991403872,
+    "honest_amount_mean": 314115.4961703731,
+    "fraud_amount_total": 12056415427.84,
+    "senders_seen_once_share": 0.998536510198547,
+    "receivers_seen_once_share": 0.8311547105050687,
+    "flagged_fraud_rule_hits": 16
+  },
+  "split": {
+    "train": {
+      "rows": 1951895,
+      "fraud": 3643,
+      "fraud_rate": 0.001866391378634609,
+      "steps": [
+        1,
+        323
+      ]
+    },
+    "valid": {
+      "rows": 410437,
+      "fraud": 560,
+      "fraud_rate": 0.0013643994084353993,
+      "steps": [
+        324,
+        377
+      ]
+    },
+    "test": {
+      "rows": 408077,
+      "fraud": 4010,
+      "fraud_rate": 0.009826576847016617,
+      "steps": [
+        378,
+        743
+      ]
+    }
+  },
+  "augmentation": {
+    "partial_drain_rows": 10845,
+    "share_range": [
+      0.05,
+      0.99
+    ]
+  },
+  "models_test": {
+    "Rule: isFlaggedFraud": {
+      "pr_auc": 0.013036615375941502,
+      "roc_auc": 0.5016209476309227,
+      "recall_at_fpr_1pct": 0.0032418952618453864,
+      "recall_at_fpr_0_1pct": 0.0032418952618453864,
+      "precision_at_recall_90": 0.009826576847016617
+    },
+    "Isolation Forest": {
+      "pr_auc": 0.2875190737291179,
+      "roc_auc": 0.9304159824066114,
+      "recall_at_fpr_1pct": 0.40349127182044886,
+      "recall_at_fpr_0_1pct": 0.0,
+      "precision_at_recall_90": 0.048813146682897136
+    },
+    "Logistic Regression": {
+      "pr_auc": 0.9893273641173879,
+      "roc_auc": 0.9980708805316707,
+      "recall_at_fpr_1pct": 0.9887780548628429,
+      "recall_at_fpr_0_1pct": 0.9815461346633416,
+      "precision_at_recall_90": 1.0
+    },
+    "LightGBM, no constraints": {
+      "pr_auc": 0.9898844333281749,
+      "roc_auc": 0.9998146056948519,
+      "recall_at_fpr_1pct": 0.9975062344139651,
+      "recall_at_fpr_0_1pct": 0.9673316708229427,
+      "precision_at_recall_90": 0.986910280883556
+    },
+    "LightGBM, monotone + calibrated (final)": {
+      "pr_auc": 0.9823507629756812,
+      "roc_auc": 0.9979919424858722,
+      "recall_at_fpr_1pct": 0.9962593516209476,
+      "recall_at_fpr_0_1pct": 0.9184538653366584,
+      "precision_at_recall_90": 0.9788846778559827
+    },
+    "LightGBM, monotone, no augmentation": {
+      "pr_auc": 0.9909633391947964,
+      "roc_auc": 0.9990963169381794,
+      "recall_at_fpr_1pct": 0.9965087281795512,
+      "recall_at_fpr_0_1pct": 0.9962593516209476,
+      "precision_at_recall_90": 0.9972158947102
+    }
+  },
+  "models_valid": {
+    "Logistic Regression": {
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "recall_at_fpr_1pct": 1.0,
+      "recall_at_fpr_0_1pct": 1.0,
+      "precision_at_recall_90": 1.0
+    },
+    "LightGBM, monotone": {
+      "pr_auc": 0.9727090741054777,
+      "roc_auc": 0.9999416462569433,
+      "recall_at_fpr_1pct": 1.0,
+      "recall_at_fpr_0_1pct": 0.9892857142857143,
+      "precision_at_recall_90": 0.9564393939393939
+    }
+  },
+  "stress_test": {
+    "Logistic Regression": {
+      "pr_auc": 0.12337500783449709,
+      "roc_auc": 0.646432858014214,
+      "recall_at_fpr_1pct": 0.12259194395796848,
+      "recall_at_fpr_0_1pct": 0.10007505629221916,
+      "precision_at_recall_90": 0.009796710894060192
+    },
+    "LightGBM, monotone, no augmentation": {
+      "pr_auc": 0.11355644049970261,
+      "roc_auc": 0.5407571453820712,
+      "recall_at_fpr_1pct": 0.16087065298974232,
+      "recall_at_fpr_0_1pct": 0.09957468101075807,
+      "precision_at_recall_90": 0.011280433187126898
+    },
+    "LightGBM, monotone + calibrated (final)": {
+      "pr_auc": 0.7627478306477106,
+      "roc_auc": 0.9130380887849436,
+      "recall_at_fpr_1pct": 0.8281210908181136,
+      "recall_at_fpr_0_1pct": 0.5576682511883913,
+      "precision_at_recall_90": 0.009795032151819323
+    }
+  },
+  "thresholds": {
+    "binary": 0.029788994023613714,
+    "t_low": 0.0010282855942978896,
+    "t_high": 0.53,
+    "min_share": 0.05
+  },
+  "min_share_grid_valid": [
+    {
+      "min_share": 0.05,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.1,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.2,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.3,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.5,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.7,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    },
+    {
+      "min_share": 0.9,
+      "total_cost": 398063.8,
+      "fraud_loss": 63.8,
+      "honest_blocked": 6,
+      "honest_partial": 0
+    }
+  ],
+  "policies_test": [
+    {
+      "policy": "binary",
+      "fraud_amount_total": 6323807770.259999,
+      "fraud_loss": 10616258.53,
+      "fraud_loss_share": 0.0016787762872753356,
+      "frauds_total": 4010,
+      "frauds_missed": 93,
+      "frauds_partial": 0,
+      "reviews": 0,
+      "honest_total": 404067,
+      "honest_blocked": 725,
+      "honest_partial": 0,
+      "honest_money_held": 95375127.05000001,
+      "honest_money_sent_by_smart_limit": 0.0,
+      "total_cost": 12066258.53
+    },
+    {
+      "policy": "three_way",
+      "fraud_amount_total": 6323807770.259999,
+      "fraud_loss": 991748.2599999999,
+      "fraud_loss_share": 0.0001568277050836453,
+      "frauds_total": 4010,
+      "frauds_missed": 9,
+      "frauds_partial": 0,
+      "reviews": 1492,
+      "honest_total": 404067,
+      "honest_blocked": 55,
+      "honest_partial": 0,
+      "honest_money_held": 5123262.609999999,
+      "honest_money_sent_by_smart_limit": 0.0,
+      "total_cost": 1847748.2599999998
+    },
+    {
+      "policy": "smart_limit",
+      "fraud_amount_total": 6323807770.259999,
+      "fraud_loss": 991748.2599999999,
+      "fraud_loss_share": 0.0001568277050836453,
+      "frauds_total": 4010,
+      "frauds_missed": 9,
+      "frauds_partial": 0,
+      "reviews": 1492,
+      "honest_total": 404067,
+      "honest_blocked": 55,
+      "honest_partial": 0,
+      "honest_money_held": 5123262.609999999,
+      "honest_money_sent_by_smart_limit": 0.0,
+      "total_cost": 1847748.2599999998
+    }
+  ],
+  "smart_limit_naive_test": {
+    "policy": "smart_limit_naive",
+    "fraud_amount_total": 6323807770.259999,
+    "fraud_loss": 312358611.26,
+    "fraud_loss_share": 0.049394071200105055,
+    "frauds_total": 4010,
+    "frauds_missed": 9,
+    "frauds_partial": 786,
+    "reviews": 1492,
+    "honest_total": 404067,
+    "honest_blocked": 0,
+    "honest_partial": 55,
+    "honest_money_held": 4556200.609999999,
+    "honest_money_sent_by_smart_limit": 567062.0,
+    "total_cost": 313121111.26
+  },
+  "smart_limit_test_detail": {
+    "high_band_rows": 3619,
+    "high_band_honest": 55,
+    "high_band_floor_below_t_low": 0,
+    "naive_fraud_partial": 786,
+    "naive_fraud_share_median": 0.04950768853026771
+  },
+  "smart_limit_test": {
+    "high_band": 3619,
+    "high_band_fraud": 3564,
+    "safe_share_fraud_median": 0.0,
+    "safe_share_honest_median": 0.0
+  },
+  "cost_sensitivity": [
+    {
+      "cost_factor": 0.25,
+      "binary": 10978758.53,
+      "three_way": 1205748.2599999998,
+      "smart_limit": 1205748.2599999998
+    },
+    {
+      "cost_factor": 1.0,
+      "binary": 12066258.53,
+      "three_way": 1847748.2599999998,
+      "smart_limit": 1847748.2599999998
+    },
+    {
+      "cost_factor": 4.0,
+      "binary": 16416258.53,
+      "three_way": 4415748.26,
+      "smart_limit": 4415748.26
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "exceeds_balance",
+      "mean_abs_shap": 4.042621762073796
+    },
+    {
+      "feature": "amount_to_balance",
+      "mean_abs_shap": 1.6955563259284305
+    },
+    {
+      "feature": "day",
+      "mean_abs_shap": 1.2845194903349417
+    },
+    {
+      "feature": "old_balance_orig",
+      "mean_abs_shap": 0.8935082698237929
+    },
+    {
+      "feature": "dest_hours_since_last",
+      "mean_abs_shap": 0.7982989000483036
+    },
+    {
+      "feature": "drains_balance",
+      "mean_abs_shap": 0.47257116288942613
+    },
+    {
+      "feature": "is_transfer",
+      "mean_abs_shap": 0.4603513771998524
+    },
+    {
+      "feature": "dest_prior_inflows",
+      "mean_abs_shap": 0.42067108692702865
+    },
+    {
+      "feature": "hour",
+      "mean_abs_shap": 0.3113354517785134
+    },
+    {
+      "feature": "amount",
+      "mean_abs_shap": 0.17245296965071213
+    },
+    {
+      "feature": "zero_balance",
+      "mean_abs_shap": 0.0667148128797919
+    },
+    {
+      "feature": "log_amount",
+      "mean_abs_shap": 0.060314394098291285
+    },
+    {
+      "feature": "dest_unique_senders_24h",
+      "mean_abs_shap": 0.05483464201081545
+    },
+    {
+      "feature": "dest_is_new",
+      "mean_abs_shap": 0.0050825704259319015
+    },
+    {
+      "feature": "orig_first_seen",
+      "mean_abs_shap": 0.0007186254495081655
+    }
+  ],
+  "decision_counts_test": {
+    "block": 3619,
+    "review": 1492
+  },
+  "example_reasons": [
+    {
+      "amount": 192815.77,
+      "balance": 192815.77,
+      "p": 1.0,
+      "safe_amount": 0.0,
+      "reasons": [
+        {
+          "factor": "share_of_balance",
+          "impact": 12.942,
+          "text": "transfer empties the sender's balance exactly"
+        },
+        {
+          "factor": "receiver",
+          "impact": 4.774,
+          "text": "receiver has never received money before"
+        },
+        {
+          "factor": "type",
+          "impact": 0.392,
+          "text": "transaction type is TRANSFER"
+        }
+      ]
+    },
+    {
+      "amount": 192815.77,
+      "balance": 192815.77,
+      "p": 0.8125,
+      "safe_amount": 0.0,
+      "reasons": [
+        {
+          "factor": "share_of_balance",
+          "impact": 14.424,
+          "text": "transfer empties the sender's balance exactly"
+        },
+        {
+          "factor": "receiver",
+          "impact": 0.624,
+          "text": "receiver got money from 0 senders in the last 24 h (3 in total)"
+        },
+        {
+          "factor": "type",
+          "impact": 0.573,
+          "text": "transaction type is CASH_OUT"
+        }
+      ]
+    },
+    {
+      "amount": 187761.76,
+      "balance": 187761.76,
+      "p": 1.0,
+      "safe_amount": 0.0,
+      "reasons": [
+        {
+          "factor": "share_of_balance",
+          "impact": 12.94,
+          "text": "transfer empties the sender's balance exactly"
+        },
+        {
+          "factor": "receiver",
+          "impact": 4.778,
+          "text": "receiver has never received money before"
+        },
+        {
+          "factor": "type",
+          "impact": 0.392,
+          "text": "transaction type is TRANSFER"
+        }
+      ]
+    }
+  ],
+  "registry": {
+    "name": "safetransfer-fraud-scorer",
+    "version": 1,
+    "alias": "champion"
+  }
+}

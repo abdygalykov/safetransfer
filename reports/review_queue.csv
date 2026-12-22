@@ -1,0 +1,141 @@
+tx_id,step,type,amount,old_balance_orig,name_orig,name_dest,fraud_probability,decision,safe_amount,reasons
+6286330,660,TRANSFER,6749.18,6749.18,C1815959102,C2020586953,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6286333,660,CASH_OUT,619502.08,619502.08,C213157987,C1929563622,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 619,502 | transaction type is CASH_OUT"
+6362519,735,CASH_OUT,444898.97,444898.97,C997831977,C709373324,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 444,899 | transaction type is CASH_OUT"
+5988729,416,CASH_OUT,145350.78,162563.0,C1299353693,C284746188,0.5238095238095238,review,0.0,sends 89% of the balance | made at 08:00 | receiver has never received money before
+6362525,735,CASH_OUT,123146.28,123146.28,C981071931,C64963279,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6292073,664,CASH_OUT,331729.06,331729.06,C1734852637,C537407577,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 331,729 | transaction type is CASH_OUT"
+6200968,576,TRANSFER,5166.31,39908.0,C486610919,C762456982,0.5238095238095238,review,0.0,sends 13% of the balance | receiver has never received money before | made at 00:00
+6271133,619,CASH_OUT,418971.0,418971.0,C1299375115,C559632898,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 418,971 | transaction type is CASH_OUT"
+6187268,569,CASH_OUT,22117.99,22117.99,C1522253641,C104739224,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+5509072,380,CASH_OUT,49076.27,49076.27,C282770927,C1266647096,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | receiver got money from 1 senders in the last 24 h (5 in total)
+6362473,731,CASH_OUT,147186.94,147186.94,C1225675649,C1599626479,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6187832,569,TRANSFER,15093.69,15093.69,C1117819828,C675389244,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+5988471,416,CASH_OUT,135066.69,218086.0,C1296660483,C1331439407,0.5238095238095238,review,0.0,sends 62% of the balance | made at 08:00 | receiver has never received money before
+5994349,421,CASH_OUT,19729.68,19729.68,C1979477621,C1623524019,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | receiver got money from 2 senders in the last 24 h (2 in total)
+6296166,672,CASH_OUT,234787.38,234787.38,C1169480265,C971747448,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | made at 00:00 | transaction type is CASH_OUT
+6283801,657,CASH_OUT,41428.9,41428.9,C2052119405,C1101469852,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6065325,513,CASH_OUT,217506.28,217506.28,C1899106071,C1046276504,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver got money from 0 senders in the last 24 h (1 in total) | transaction type is CASH_OUT
+5560774,384,TRANSFER,155733.29,358850.0,C438646919,C1815200941,0.5238095238095238,review,0.0,sends 43% of the balance | receiver has never received money before | made at 00:00
+6175795,565,CASH_OUT,325668.67,325668.67,C460734138,C431204318,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 325,669 | transaction type is CASH_OUT"
+5996416,425,CASH_OUT,204030.2,204030.2,C1353907463,C79931133,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6283813,658,CASH_OUT,82535.57,82535.57,C1271662433,C4388262,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6186778,568,CASH_OUT,2747.85,2747.85,C598860106,C2038068199,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6286324,660,TRANSFER,51725.86,51725.86,C141049972,C823707248,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6283237,656,CASH_OUT,53754.99,81961.0,C902730447,C145217439,0.5238095238095238,review,0.0,sends 66% of the balance | made at 08:00 | receiver has never received money before
+6010850,443,CASH_OUT,348915.96,348915.96,C1627009225,C1624188690,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 348,916 | transaction type is CASH_OUT"
+6264914,612,CASH_OUT,346183.99,346183.99,C2146001467,C1068882086,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 346,184 | transaction type is CASH_OUT"
+6014708,450,CASH_OUT,422261.63,422261.63,C2033019735,C1759587587,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 422,262 | transaction type is CASH_OUT"
+6347176,694,CASH_OUT,174107.36,174107.36,C1305053025,C1164504489,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6020363,465,CASH_OUT,44946.2,44946.2,C1797253023,C1822942612,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6264974,613,CASH_OUT,51589.87,51589.87,C1614655562,C644722343,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is CASH_OUT
+6019783,458,CASH_OUT,42111.26,109026.0,C396013123,C2059349743,0.5238095238095238,review,0.0,sends 39% of the balance | made at 02:00 | transaction type is CASH_OUT
+6168740,562,CASH_OUT,203881.96,203881.96,C1224520946,C819353215,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver got money from 0 senders in the last 24 h (1 in total) | transaction type is CASH_OUT
+5562285,385,CASH_OUT,70270.73,93809.0,C1737887739,C2040400760,0.5238095238095238,review,0.0,sends 75% of the balance | made at 01:00 | receiver has never received money before
+6009344,439,CASH_OUT,328583.51,547341.12,C491119745,C1764983394,0.5238095238095238,review,0.0,sends 60% of the balance | made at 07:00 | transaction type is CASH_OUT
+6074062,515,CASH_OUT,124465.49,124465.49,C293831245,C100500839,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6100667,523,CASH_OUT,497928.97,497928.97,C881548240,C1750630273,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 497,929 | transaction type is CASH_OUT"
+6301484,682,CASH_OUT,64557.77,64557.77,C1662040818,C906325227,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | made at 10:00 | receiver got money from 0 senders in the last 24 h (18 in total)
+5556221,383,TRANSFER,339591.38,793736.0,C681375394,C21768061,0.5238095238095238,review,0.0,"sends 43% of the balance | receiver has never received money before | large amount: 339,591"
+5976930,407,CASH_OUT,48132.52,48132.52,C948664431,C1693545577,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6030113,473,CASH_OUT,36996.83,36996.83,C77588545,C826538510,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6259992,608,CASH_OUT,44071.95,171220.91,C114742399,C1280739079,0.5238095238095238,review,0.0,sends 26% of the balance | made at 08:00 | receiver has never received money before
+6358055,712,CASH_OUT,344886.44,344886.44,C278939913,C1448175879,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 344,886 | transaction type is CASH_OUT"
+6038103,478,TRANSFER,51183.25,51183.25,C1783931496,C10748060,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6118832,537,CASH_OUT,266546.68,266546.68,C1746999041,C1695279760,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | receiver got money from 1 senders in the last 24 h (6 in total)
+6273175,634,CASH_OUT,215299.28,215299.28,C1776720234,C1185292292,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver got money from 0 senders in the last 24 h (5 in total) | transaction type is CASH_OUT
+5675346,397,CASH_OUT,52689.13,52689.13,C2024128077,C221905096,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | receiver got money from 1 senders in the last 24 h (4 in total)
+6122724,540,CASH_OUT,342970.95,342970.95,C1947443919,C1241262856,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 342,971 | transaction type is CASH_OUT"
+6261061,609,CASH_OUT,112363.33,112363.33,C351362934,C1072775403,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | made at 09:00
+6261024,608,CASH_OUT,57342.19,60334.0,C1101334122,C1946802682,0.5238095238095238,review,0.0,sends 95% of the balance | made at 08:00 | transaction type is CASH_OUT
+6260676,608,CASH_OUT,84030.6,116341.0,C587102253,C2129759452,0.5238095238095238,review,0.0,sends 72% of the balance | made at 08:00 | receiver has never received money before
+6362481,731,CASH_OUT,429359.76,429359.76,C362433458,C1092024343,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 429,360 | transaction type is CASH_OUT"
+6060438,500,CASH_OUT,21832.43,21832.43,C1802633720,C1187210067,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6353757,707,TRANSFER,15371.72,15371.72,C589262212,C1774278732,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6112506,526,CASH_OUT,319883.28,319883.28,C804647095,C2035017998,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | transaction type is CASH_OUT | large amount: 319,883"
+6353186,705,CASH_OUT,62898.81,62898.81,C1544409722,C1880051906,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver got money from 0 senders in the last 24 h (4 in total) | made at 09:00
+6259990,608,CASH_OUT,96669.53,101734.0,C1507493328,C831515314,0.5238095238095238,review,0.0,sends 95% of the balance | made at 08:00 | transaction type is CASH_OUT
+6260635,608,CASH_OUT,79579.26,102474.0,C1288235478,C798668727,0.5238095238095238,review,0.0,sends 78% of the balance | made at 08:00 | receiver got money from 0 senders in the last 24 h (7 in total)
+6259986,608,CASH_OUT,38835.51,79365.0,C899033551,C483091479,0.5238095238095238,review,0.0,sends 49% of the balance | made at 08:00 | receiver got money from 0 senders in the last 24 h (2 in total)
+6260237,608,CASH_OUT,16234.19,38163.0,C2106981952,C2096547827,0.5238095238095238,review,0.0,sends 43% of the balance | made at 08:00 | receiver has never received money before
+6277179,640,CASH_OUT,49871.73,49871.73,C981772775,C49776683,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT
+6039535,483,CASH_OUT,113650.7,165998.97,C695421356,C862125080,0.5238095238095238,review,0.0,sends 68% of the balance | made at 03:00 | transaction type is CASH_OUT
+6118828,537,CASH_OUT,1504.73,1504.73,C237626007,C649046930,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is CASH_OUT
+6260184,608,CASH_OUT,51595.78,54938.0,C563033838,C1180472225,0.5238095238095238,review,0.0,sends 94% of the balance | made at 08:00 | receiver got money from 0 senders in the last 24 h (8 in total)
+5597311,394,CASH_OUT,201247.25,201247.25,C1380307239,C1910018633,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | transaction type is CASH_OUT | receiver got money from 1 senders in the last 24 h (11 in total)
+6359257,715,CASH_OUT,329424.14,329424.14,C1663993817,C1938611735,0.5238095238095238,review,0.0,"transfer empties the sender's balance exactly | large amount: 329,424 | transaction type is CASH_OUT"
+6030116,473,TRANSFER,7009.93,7009.93,C53019393,C304768770,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6282153,656,CASH_OUT,11973.69,159183.0,C116840903,C1335232470,0.5238095238095238,review,0.0,sends 8% of the balance | made at 08:00 | receiver has never received money before
+6282695,656,CASH_OUT,96796.76,111244.0,C883615948,C1518624258,0.5238095238095238,review,0.0,sends 87% of the balance | made at 08:00 | transaction type is CASH_OUT
+5962323,406,TRANSFER,20842.92,20842.92,C2099780546,C1566929124,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6294026,669,CASH_OUT,57658.26,57658.26,C855053423,C1354741031,0.5238095238095238,review,0.0,transfer empties the sender's balance exactly | receiver has never received money before
+6362618,743,TRANSFER,850002.52,850002.52,C1685995037,C2080388513,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 850,003"
+5407591,378,TRANSFER,192815.77,192815.77,C2040900392,C623153893,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362617,743,CASH_OUT,6311409.28,6311409.28,C1162922333,C1365125890,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 6,311,409 | transaction type is CASH_OUT"
+6362616,743,TRANSFER,6311409.28,6311409.28,C1529008245,C1881841831,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 6,311,409"
+6362614,743,TRANSFER,339682.13,339682.13,C2013999242,C1850423904,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 339,682"
+6362613,743,CASH_OUT,1258818.82,1258818.82,C1436118706,C1240760502,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,258,819 | transaction type is CASH_OUT"
+6362612,743,TRANSFER,1258818.82,1258818.82,C1531301470,C1470998563,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,258,819"
+5413430,378,TRANSFER,187761.76,187761.76,C901042408,C469325256,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362610,742,TRANSFER,63416.99,63416.99,C778071008,C1812552860,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362608,742,TRANSFER,258355.42,258355.42,C1226129332,C1744173808,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 258,355"
+6362568,739,TRANSFER,194521.28,194521.28,C1696012302,C411128068,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362570,740,TRANSFER,748139.48,748139.48,C1183186026,C1620658775,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 748,139"
+6362572,740,TRANSFER,1312694.5,1312694.5,C1681615431,C492082350,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,312,694"
+6362573,740,CASH_OUT,1312694.5,1312694.5,C1078953751,C1920187579,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,312,694 | receiver has never received money before"
+6362558,738,TRANSFER,114490.39,114490.39,C983453370,C1060799549,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362560,739,TRANSFER,176549.59,176549.59,C591532921,C1612941843,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362562,739,TRANSFER,7758036.72,7758036.72,C365237849,C332427023,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 7,758,037"
+6362563,739,CASH_OUT,7758036.72,7758036.72,C459813446,C294714363,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 7,758,037 | transaction type is CASH_OUT"
+6362564,739,TRANSFER,156691.56,156691.56,C671228809,C1102996671,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362550,738,TRANSFER,108240.74,108240.74,C1417837233,C2097692432,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362552,738,TRANSFER,297846.16,297846.16,C776297547,C1422239092,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362554,738,TRANSFER,106584.32,106584.32,C1375184391,C291162245,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362556,738,TRANSFER,814689.88,814689.88,C2029041842,C1023330867,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 814,690"
+6362542,737,TRANSFER,946705.53,946705.53,C1524194171,C357888969,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 946,706"
+6362544,737,TRANSFER,2194533.79,2194533.79,C871130115,C1027984317,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 2,194,534"
+6362545,737,CASH_OUT,2194533.79,2194533.79,C1907033447,C1163998762,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 2,194,534 | transaction type is CASH_OUT"
+6362546,737,TRANSFER,167606.49,167606.49,C1631161002,C2099952089,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362548,737,TRANSFER,1281113.84,1281113.84,C2044735759,C2118381511,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,281,114"
+6362549,737,CASH_OUT,1281113.84,1281113.84,C1346995049,C1049862186,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,281,114 | receiver has never received money before"
+5477541,379,TRANSFER,2983996.6,2983996.6,C491418989,C2053136767,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 2,983,997"
+5477542,379,CASH_OUT,2983996.6,2983996.6,C588956129,C1673836428,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 2,983,997 | receiver has never received money before"
+5467196,379,TRANSFER,8317724.27,8317724.27,C2084166173,C1399946131,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 8,317,724"
+5467197,379,CASH_OUT,8317724.27,8317724.27,C2079730259,C684635804,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 8,317,724 | receiver has never received money before"
+5460819,379,TRANSFER,626673.66,626673.66,C714182090,C1823914038,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 626,674"
+6362534,736,TRANSFER,274799.58,274799.58,C1459244245,C957617194,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362536,736,TRANSFER,172915.56,172915.56,C809421762,C922949520,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362538,736,TRANSFER,3912252.81,3912252.81,C1027836426,C1420360945,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 3,912,253"
+6362539,736,CASH_OUT,3912252.81,3912252.81,C2015532834,C1094245797,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 3,912,253 | transaction type is CASH_OUT"
+6362540,737,TRANSFER,190100.29,190100.29,C369775274,C1048847167,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362528,736,TRANSFER,10000000.0,11314660.84,C412961249,C253674970,1.0,block,0.0,"sends 88% of the balance | receiver has never received money before | large amount: 10,000,000"
+6362529,736,CASH_OUT,10000000.0,10000000.0,C1842402025,C1291939349,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 10,000,000 | receiver has never received money before"
+6362530,736,TRANSFER,1314660.84,1314660.84,C1460351581,C898200380,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,314,661"
+6362531,736,CASH_OUT,1314660.84,1314660.84,C1660278884,C464467238,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,314,661 | receiver has never received money before"
+6362532,736,TRANSFER,537539.57,537539.57,C2018539678,C282412954,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 537,540"
+6362533,736,CASH_OUT,537539.57,537539.57,C1804356625,C1581411164,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 537,540"
+6362518,735,TRANSFER,444898.97,444898.97,C317427363,C1466075783,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 444,899"
+6362520,735,TRANSFER,417103.68,417103.68,C336307904,C1155915285,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 417,104"
+6362522,735,TRANSFER,92735.71,92735.71,C1351323617,C413722554,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362524,735,TRANSFER,123146.28,123146.28,C1625883009,C918154390,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362510,734,TRANSFER,2079746.13,2079746.13,C303008218,C1140317769,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 2,079,746"
+6362511,734,CASH_OUT,2079746.13,2079746.13,C1063299871,C884992368,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 2,079,746 | receiver has never received money before"
+6362514,735,TRANSFER,243459.96,243459.96,C97010398,C1660559503,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362516,735,TRANSFER,256417.06,256417.06,C383197535,C316531144,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+5506814,380,TRANSFER,3070709.95,3070709.95,C739766096,C2100602462,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 3,070,710"
+5506815,380,CASH_OUT,3070709.95,3070709.95,C1489638562,C1524302218,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 3,070,710 | transaction type is CASH_OUT"
+5479344,379,CASH_OUT,4445514.2,4445514.2,C812001868,C126759793,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 4,445,514 | transaction type is CASH_OUT"
+5479343,379,TRANSFER,4445514.2,4445514.2,C1149729385,C246500623,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 4,445,514"
+6362506,734,TRANSFER,10000000.0,11810044.85,C1891630790,C2124431731,1.0,block,0.0,"sends 85% of the balance | receiver has never received money before | large amount: 10,000,000"
+6362507,734,CASH_OUT,10000000.0,10000000.0,C131420902,C635621973,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 10,000,000 | transaction type is CASH_OUT"
+6362508,734,TRANSFER,1810044.85,1810044.85,C1987403065,C846200321,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,810,045"
+6362509,734,CASH_OUT,1810044.85,1810044.85,C491326843,C1833702412,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,810,045 | transaction type is CASH_OUT"
+6362494,732,TRANSFER,1157971.07,1157971.07,C644458914,C791288135,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,157,971"
+6362495,732,CASH_OUT,1157971.07,1157971.07,C1123625591,C355172230,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,157,971 | transaction type is CASH_OUT"
+6362496,733,TRANSFER,905919.58,905919.58,C1435012203,C450820106,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 905,920"
+6362498,733,TRANSFER,438859.1,438859.1,C482285608,C1495765075,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 438,859"
+6362500,733,TRANSFER,1548376.44,1548376.44,C1119842359,C826187044,1.0,block,0.0,"transfer empties the sender's balance exactly | receiver has never received money before | large amount: 1,548,376"
+6362501,733,CASH_OUT,1548376.44,1548376.44,C1168267667,C2079585143,1.0,block,0.0,"transfer empties the sender's balance exactly | large amount: 1,548,376 | transaction type is CASH_OUT"
+6362486,732,TRANSFER,59677.48,59677.48,C1489751550,C934061897,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362488,732,TRANSFER,311832.17,311832.17,C65054182,C833307608,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER
+6362490,732,TRANSFER,249365.63,249365.63,C372564056,C977922578,1.0,block,0.0,transfer empties the sender's balance exactly | receiver has never received money before | transaction type is TRANSFER

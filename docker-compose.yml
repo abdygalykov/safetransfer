@@ -1,0 +1,35 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: safetransfer-api
+    volumes:
+      - ./artifacts:/app/artifacts
+    ports:
+      - "8000:8000"
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    container_name: safetransfer-dashboard
+    environment:
+      - API_URL=http://api:8000
+      - QUEUE_PATH=/app/reports/review_queue.csv
+    volumes:
+      - ./reports:/app/reports:ro
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+  feature-job:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: safetransfer-feature-job
+    command: ["python", "scripts/scheduler.py", "--hours", "24"]
+    volumes:
+      - ./data:/app/data:ro
+      - ./artifacts:/app/artifacts
