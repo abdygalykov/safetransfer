@@ -33,3 +33,19 @@ services:
     volumes:
       - ./data:/app/data:ro
       - ./artifacts:/app/artifacts
+
+  bank:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["uvicorn", "bank.app:app", "--host", "0.0.0.0", "--port", "8502"]
+    environment:
+      - API_URL=http://api:8000
+    volumes:
+      - ./bank:/app/bank:ro
+      - ./reports:/app/reports:ro
+      - ./artifacts:/app/artifacts
+    ports:
+      - "127.0.0.1:8502:8502"
+    depends_on:
+      - api
