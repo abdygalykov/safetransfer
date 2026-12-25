@@ -9,3 +9,4 @@ artifacts/*.sqlite
 mlruns/
 mlflow.db
 .pytest_cache/
+artifacts/bank.sqlite*
