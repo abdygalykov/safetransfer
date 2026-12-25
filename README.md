@@ -36,7 +36,8 @@ the amount released makes Smart Limit safe: it never pays a fraudster. On PaySim
 approvals, because the honest clients in the top band are flagged for *what* they ask (≈40 % of the balance at
 night), not for the size — see the report for the discussion.
 
-All numbers come from `reports/metrics.json`, written by the pipeline.
+All numbers come from `reports/metrics.json`, written by the pipeline. The report and slides refer to the
+release tagged **`v1.0`**.
 
 ## Architecture
 
@@ -101,11 +102,18 @@ Decision rule on the calibrated probability `p`:
 1. **Data.** Download PaySim from Kaggle (`kaggle datasets download ealaxi/paysim1` or the Download button at
    https://www.kaggle.com/datasets/ealaxi/paysim1) and put `PS_20174392719_1491204439457_log.csv` into `data/raw/`.
 
-2. **Environment** (Python 3.11–3.13):
+2. **Environment.** Tested with **Python 3.13**; `requirements.txt` pins the exact versions the
+   notebooks, tests and reported results were produced with:
    ```bash
    python -m venv venv
    venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
    pip install -r requirements.txt
+   ```
+   To run notebooks from the command line exactly as they were checked:
+   ```bash
+   jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb
+   jupyter nbconvert --to notebook --execute --inplace notebooks/02_training_and_evaluation.ipynb
+   jupyter nbconvert --to notebook --execute --inplace notebooks/03_smart_limit_and_explanations.ipynb
    ```
 
 3. **Notebooks** — run in order, each from start to finish:
