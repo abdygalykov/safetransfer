@@ -4,14 +4,18 @@
 """
 
 import os
+import sys
 from pathlib import Path
 
 import pandas as pd
 import requests
 import streamlit as st
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from bank.ledger import ROOT, read_payment, session
+
 API_URL = os.getenv("API_URL", "http://localhost:8000")
-QUEUE_PATH = Path(os.getenv("QUEUE_PATH", Path(__file__).resolve().parents[1] / "reports" / "review_queue.csv"))
+BANK_DB = Path(os.getenv("BANK_DB", ROOT / "artifacts/bank.sqlite"))
 
 DECISIONS = {
     "approve": ("Approve", "The transfer goes through."),
@@ -20,6 +24,24 @@ DECISIONS = {
                         "until a bank call-back or a 24 h cooling-off."),
     "block": ("Block", "Not even a small part is safe: the transfer is stopped and sent to the anti-fraud team."),
 }
+
+
+
+def bank_queue():
+    """Transfers scored by the model on the bank site that are held or blocked."""
+    with session(BANK_DB) as db:
+        rows = db.execute("SELECT * FROM payments WHERE source='model' "
+                          "AND status IN ('review','partial','block') ORDER BY created DESC")
+        payments = [read_payment(r) for r in rows]
+    return pd.DataFrame([{
+        "tx_id": p["id"], "step": p["step"], "type": p["kind"], "amount": p["amount"] / 100,
+        "old_balance_orig": p["before"] / 100, "name_dest": p["recipient"],
+        "decision": "partial_approve" if p["status"] == "partial" else p["status"],
+        "fraud_probability": p["probability"], "safe_amount": p["sent"] / 100,
+        "reasons": " | ".join(r["text"] for r in p["reasons"]),
+    } for p in payments], columns=["tx_id", "step", "type", "amount", "old_balance_orig", "name_dest",
+                                   "decision", "fraud_probability", "safe_amount", "reasons"])
+
 
 st.set_page_config(page_title="SafeTransfer", layout="wide")
 st.title("SafeTransfer — fraud check for P2P transfers")
@@ -38,9 +60,10 @@ with st.sidebar:
 queue_tab, check_tab = st.tabs(["Review queue", "Check a transfer"])
 
 with queue_tab:
-    st.subheader("Transactions waiting for an analyst (test period)")
-    if QUEUE_PATH.exists():
-        queue = pd.read_csv(QUEUE_PATH)
+    st.subheader("Transactions waiting for an analyst (from the bank)")
+    if BANK_DB.exists():
+        st.button("Refresh")
+        queue = bank_queue()
         choice = st.radio("Decision", ["review", "partial_approve", "block"], horizontal=True,
                           format_func=lambda d: DECISIONS[d][0])
         view = queue[queue["decision"] == choice]
@@ -58,7 +81,7 @@ with queue_tab:
             },
         )
     else:
-        st.info("No queue yet. Run `python scripts/run_pipeline.py` to create reports/review_queue.csv.")
+        st.info("No bank database yet. Start the bank and make a transfer.")
 
 with check_tab:
     left, right = st.columns([1, 1.3])
